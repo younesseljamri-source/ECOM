@@ -1,0 +1,6 @@
+{
+  "name": "Google Sheets Confirmation and Delivery",
+  "description": "A Google Sheets integration for confirmation and delivery log tracking with client names, cities, phone numbers, status selection, and real-time statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
